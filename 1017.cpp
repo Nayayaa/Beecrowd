@@ -1,0 +1,16 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main() {
+    
+    int tempo, velocidade;
+    double gasto;
+    
+    cin >> tempo >> velocidade;
+    gasto = (tempo * velocidade) / 12.0;
+    
+    cout << fixed << setprecision(3) << gasto << endl;
+
+    return 0;
+}
